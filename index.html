@@ -6,8 +6,9 @@
 <meta name="theme-color" content="#000000">
 <meta name="referrer" content="no-referrer">
 <link rel="canonical" href="https://r5connect.github.io/">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
-<title>R5 Connect — About, terms &amp; privacy</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>R5 Connect · Independent Android companion for the Renault 5</title>
+<meta name="description" content="Explore R5 Connect, a private Android project for the Renault 5 E-Tech. See app screenshots, road test notes, the roadmap, terms and privacy policy.">
 <style>
 :root{color-scheme:dark;--y:#ffd326;--line:#292a2c;--dim:#acafb5}
 *{box-sizing:border-box}
@@ -48,17 +49,176 @@ footer{color:var(--dim);font-size:13px;border-bottom:0;padding-bottom:48px}
 #contact{border:0}#contact strong{overflow-wrap:anywhere}
 @media(max-width:760px){.hero{grid-template-columns:1fr;gap:30px}.art{grid-row:1;display:block;background:none}.art svg{width:108px}.hero{padding-block:38px}main{display:block;padding-top:12px}nav{position:static;display:grid;grid-template-columns:1fr 1fr;gap:0 14px;margin-bottom:36px}nav span{margin-right:6px}nav a{font-size:13px}.meta{display:grid;gap:6px}body{font-size:16px}section{padding-block:32px}}
 @media print{nav,.skip{display:none}main,.hero{display:block}.art{display:none}body,p,dd,a,strong,.note{background:white;color:black}}
+
+html{scroll-padding-top:12px}
+.wrap{max-width:1300px}
+header{flex-wrap:nowrap;gap:22px}
+header a{text-decoration:none;color:#ddd;font-size:15px;font-weight:600}
+header a:hover,.links a:hover,.actions a:not(.cta):hover{color:var(--y)}
+.brand{display:flex;align-items:center;gap:5px;letter-spacing:.02em;font-size:17px;white-space:nowrap}
+.brand svg{width:39px;height:36px;margin-right:9px}
+.brand span{font-style:italic}
+.links,.actions,.status{display:flex;align-items:center;gap:clamp(14px,3vw,38px)}
+.help{border:1px solid #484848;border-radius:99px;padding:7px 17px}
+.help span{color:var(--y);margin-left:7px}
+.hero{grid-template-columns:45% 55%;gap:0;position:relative;padding:clamp(60px,7vw,106px) 0}
+.lead{z-index:1}
+.hero h1{font-size:clamp(50px,6.45vw,86px);letter-spacing:-.075em;margin:18px 0 23px}
+.hero p{max-width:38ch;font-size:clamp(17px,1.52vw,20px)}
+.vehicle{position:relative;isolation:isolate;background:radial-gradient(ellipse at 55% 81%,#29251b 0,transparent 61%);padding-top:10%}
+.vehicle div{position:absolute;inset:-5% 0 0;display:grid;place-items:start center;z-index:-1}
+.vehicle svg{width:58%;opacity:.105}
+.vehicle img{display:block;width:100%;height:auto;filter:drop-shadow(0 16px 9px #000)}
+.actions{margin-top:31px;gap:21px;flex-wrap:wrap}
+.actions a{font-weight:650;font-size:15px;color:white;text-underline-offset:6px}
+.actions .cta,.cta,button{display:inline-flex;justify-content:center;align-items:center;gap:14px;color:#080808;background:var(--y);border-radius:40px;border:none;padding:12px 20px;font:700 15px/1.6 system-ui;text-decoration:none;cursor:pointer}
+.cta:hover,.actions .cta:hover,button:hover{background:#fff;color:#000}
+.cta span{font-size:21px;line-height:1}
+.status{border-block:1px solid var(--line);padding:18px 0;justify-content:space-between;color:#bdbfc5;font-size:14px;gap:8px 24px;flex-wrap:wrap}
+.status b{color:#fff}.status b:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--y);margin-right:10px}
+.feature,.legalhead{padding:clamp(50px,6vw,86px) 0}
+.legalhead{padding-bottom:14px}
+.kicker{font:650 12px/1.6 ui-monospace,Consolas,monospace;letter-spacing:.1em;color:var(--y);text-transform:uppercase}
+.feature h2,.legalhead h2{font-size:clamp(35px,4.2vw,55px);line-height:1.06;margin-block:12px 20px;letter-spacing:-.055em}
+.feature>p{max-width:71ch}
+.shots{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.4vw,22px);margin-top:34px}
+.shot{min-width:0;text-decoration:none}
+.frame{display:block;aspect-ratio:1/1.42;border:1px solid #383838;border-radius:19px;overflow:hidden;background:#0a0b0c}
+.frame img{width:100%;height:auto;display:block}
+.shot:hover .frame,.shot:focus-visible .frame{border-color:var(--y)}
+.shot strong{display:flex;justify-content:space-between;font-size:19px;margin-top:12px}
+.shot strong span{color:var(--y)}
+.shot small{display:block;color:#b9bcc0;font-size:14px;line-height:1.45}
+dialog{border:1px solid #414141;background:#0a0b0c;color:white;padding:6px;border-radius:20px;max-width:95vw;max-height:97dvh}
+dialog::backdrop{background:#000d}
+dialog img{display:block;margin:auto;max-height:calc(95dvh - 74px);max-width:min(90vw,530px);width:auto}
+.bar{display:flex;align-items:center;gap:6px;margin-bottom:5px}
+.bar b{flex:1;text-align:center}.bar button{background:#191a1b;color:var(--y);font-size:22px;width:44px;height:44px;padding:0}
+button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid white;outline-offset:3px}
+.split{display:grid;grid-template-columns:32% minmax(0,1fr);gap:7%}
+article h3{font-size:clamp(27px,3vw,37px);letter-spacing:-.045em;margin:9px 0 14px}
+article+article{margin-top:34px;padding-top:34px;border-top:1px solid var(--line)}
+summary{color:var(--y);cursor:pointer;margin-top:18px;font-weight:650}
+h4{font-size:20px;margin:22px 0 6px}
+details a{display:inline-block;margin-top:16px}
+.milestones{margin-top:30px}
+.milestones>div{display:grid;grid-template-columns:24% minmax(0,1fr);gap:5%;border-top:1px solid var(--line);padding:22px 0}
+.milestones b{font-size:22px;letter-spacing:-.03em}
+.milestones small{display:block;color:#aaaeb4;font-size:14px}
+.milestones>div:first-child small,.note strong{color:var(--y)}
+.milestones h3{margin:0 0 6px;font-size:21px}
+.milestones p,.note p{font-size:16px}
+#beta label{display:block;font-weight:600;margin-bottom:15px}
+#beta input,#beta textarea{width:100%;border-radius:10px;border:1px solid #494949;background:#121314;color:#fff;padding:12px;font:400 16px/1.5 system-ui;display:block;margin-top:6px;resize:vertical}
+#beta small{color:#b9bcc0;font-weight:400}
+#beta .actions{margin:14px 0}
+#beta button+button{background:#242424;color:#fff}
+#beta .fine{font-size:14px;overflow-wrap:anywhere}
+#draft{white-space:pre-wrap;overflow-wrap:anywhere;user-select:all}
+[hidden]{display:none!important}
+@media(max-width:920px){
+header{flex-wrap:wrap;gap:16px;padding-block:16px}
+.links{order:3;justify-content:space-between;width:100%;gap:10px}
+.hero h1{font-size:6.6vw}.hero p{font-size:17px}
+.actions{gap:14px}
+.shots{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:24px}
+.split{grid-template-columns:33% minmax(0,1fr);gap:5%}
+}
+@media(max-width:700px){
+.hero,.split{display:block}.hero{padding:42px 0 24px}
+.hero h1{font-size:clamp(45px,13vw,76px);margin:12px 0 17px}
+.vehicle{margin:32px auto 4px;max-width:485px}
+.brand{font-size:15px}.brand svg{width:32px;height:30px;margin-right:4px}
+.links a,header a:last-child{font-size:14px}
+.help{padding:5px 11px}
+.status{line-height:1.5}
+.actions{margin-top:22px}.actions a,.actions .cta{font-size:14px}.actions .cta{padding:11px 16px}
+.shots{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px;margin-top:22px}
+.frame{border-radius:14px}.shot strong{font-size:17px;margin-top:8px}
+.milestones>div{display:block}.milestones>div>div:first-child{display:flex;align-items:baseline;gap:16px;margin-bottom:8px}
+.milestones b{font-size:18px;color:var(--y)}.milestones h3{font-size:19px}
+article,.beta-fields{margin-top:30px}
+}
+@media(max-width:380px){.links a{font-size:12px}.actions a,.actions .cta{font-size:13px}.actions .cta{padding-inline:12px;gap:6px}}
 </style>
+<script src="gallery.js" defer></script>
 </head>
 <body id="top">
-<a class="skip" href="#terms">Skip to terms and privacy</a>
+<a class="skip" href="#gallery">Skip to screenshots</a>
 <div class="wrap">
-<header><a href="#top" class="brand"><span>R5</span> CONNECT</a><a href="#contact">Support &amp; privacy ↘</a></header>
-<div class="hero"><div><div class="tag">Independent Android companion</div>
-<h1>R5<span> Connect</span></h1>
-<p>Check the last reported range, review charging sessions and find your parked Renault 5. R5 Connect brings vehicle information and supported controls together on your phone.</p></div>
-<div class="art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="29 31.5 50 45" fill="#fff" role="img" aria-label="R5 Connect five-segment emblem"><path d="M48.714124,32.053107L55.231686,32.053107L44.314105,54.798069L37.796542,54.798069ZM35.274645,60.052022L41.792207,60.052022L34.162669,75.946893L31.635451,75.946893L29.624318,71.823537Z"/><path d="M56.428789,32.053107L62.946352,32.053107L52.028770,54.798069L45.511208,54.798069ZM42.989310,60.052022L49.506872,60.052022L41.877334,75.946893L35.359772,75.946893Z"/><path d="M64.143455,32.053107L70.661017,32.053107L65.617222,42.561013L59.099660,42.561013ZM56.641608,47.681955L63.159170,47.681955L59.743435,54.798069L53.225873,54.798069Z"/><path d="M71.858120,32.053107L78.375682,32.053107L73.331887,42.561013L66.814325,42.561013ZM64.356273,47.681955L70.873835,47.681955L57.306665,75.946893L50.789103,75.946893Z"/><path d="M72.070939,47.681955L74.199122,47.681955L76.449676,52.137839L65.021331,75.946893L58.503768,75.946893Z"/></svg></div></div>
-<div class="meta"><b>R5 Connect · UK</b><span>Effective · <time datetime="2026-12-18">18 December 2026</time></span><span>Policy revised · <time datetime="2026-12-18">18 December 2026</time></span></div>
+<header>
+<a class="brand" href="#top" aria-label="R5 Connect home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="29 31.5 50 45" fill="#fff" role="img" aria-label="R5 Connect five-segment emblem"><path d="M48.714124,32.053107L55.231686,32.053107L44.314105,54.798069L37.796542,54.798069ZM35.274645,60.052022L41.792207,60.052022L34.162669,75.946893L31.635451,75.946893L29.624318,71.823537Z"/><path d="M56.428789,32.053107L62.946352,32.053107L52.028770,54.798069L45.511208,54.798069ZM42.989310,60.052022L49.506872,60.052022L41.877334,75.946893L35.359772,75.946893Z"/><path d="M64.143455,32.053107L70.661017,32.053107L65.617222,42.561013L59.099660,42.561013ZM56.641608,47.681955L63.159170,47.681955L59.743435,54.798069L53.225873,54.798069Z"/><path d="M71.858120,32.053107L78.375682,32.053107L73.331887,42.561013L66.814325,42.561013ZM64.356273,47.681955L70.873835,47.681955L57.306665,75.946893L50.789103,75.946893Z"/><path d="M72.070939,47.681955L74.199122,47.681955L76.449676,52.137839L65.021331,75.946893L58.503768,75.946893Z"/></svg><span>R5</span> CONNECT</a>
+<div class="links"><a href="#gallery">Screens</a><a href="#news">News</a><a href="#roadmap">Roadmap</a><a href="#beta">Beta</a><a href="#privacy">Privacy</a></div>
+<a class="help" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+</header>
+<div class="hero">
+<div class="lead">
+<div class="tag">Private development</div>
+<h1>R5 <span>Connect</span></h1>
+<p>An independent Android companion for the Renault 5 E-Tech. Check your range, review charging sessions and warm the cabin before you leave.</p>
+<div class="actions"><a class="cta" href="#gallery">Explore the app <span>↓</span></a><a href="#news">Development news</a></div>
+</div>
+<div class="vehicle"><div aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="29 31.5 50 45" fill="#fff" role="img" aria-label="R5 Connect five-segment emblem"><path d="M48.714124,32.053107L55.231686,32.053107L44.314105,54.798069L37.796542,54.798069ZM35.274645,60.052022L41.792207,60.052022L34.162669,75.946893L31.635451,75.946893L29.624318,71.823537Z"/><path d="M56.428789,32.053107L62.946352,32.053107L52.028770,54.798069L45.511208,54.798069ZM42.989310,60.052022L49.506872,60.052022L41.877334,75.946893L35.359772,75.946893Z"/><path d="M64.143455,32.053107L70.661017,32.053107L65.617222,42.561013L59.099660,42.561013ZM56.641608,47.681955L63.159170,47.681955L59.743435,54.798069L53.225873,54.798069Z"/><path d="M71.858120,32.053107L78.375682,32.053107L73.331887,42.561013L66.814325,42.561013ZM64.356273,47.681955L70.873835,47.681955L57.306665,75.946893L50.789103,75.946893Z"/><path d="M72.070939,47.681955L74.199122,47.681955L76.449676,52.137839L65.021331,75.946893L58.503768,75.946893Z"/></svg></div><img width="1320" height="660" src="renault-5.webp" alt="Yellow Renault 5 E-Tech seen from the front and side" fetchpriority="high"></div>
+</div>
+<div class="status"><b>Build 41 · Private testing</b><span>No public download. R5 Connect is unofficial and independent of Renault.</span><a href="#beta">Register beta interest ↗</a></div>
+<section class="feature" id="gallery">
+<div class="kicker">App gallery</div>
+<h2>Five screens, one car.</h2>
+<p>Captured on an Android phone using the approved offline Build 31 with simulated data. Later builds have changed some controls. Select a screen to enlarge it.</p>
+<div class="shots"><a class="shot" href="screens/home.webp"><span class="frame"><img src="screens/home.webp" alt="A yellow Renault 5 above the battery gauge and climate, horn and lights controls." width="800" height="1142"></span><strong>Home<span aria-hidden="true">↗</span></strong><small>Battery, range and quick controls</small></a>
+<a class="shot" href="screens/charge.webp"><span class="frame"><img src="screens/charge.webp" alt="Charge limits with two sliders on a single rail and an example charging session." width="800" height="1629"></span><strong>Charge<span aria-hidden="true">↗</span></strong><small>Charge limits and session history</small></a>
+<a class="shot" href="screens/controls.webp"><span class="frame"><img src="screens/controls.webp" alt="Right-hand-drive cockpit with temperature controls and scheduled departures." width="800" height="1629"></span><strong>Controls<span aria-hidden="true">↗</span></strong><small>Cabin temperature and departures</small></a>
+<a class="shot" href="screens/explore.webp"><span class="frame"><img src="screens/explore.webp" alt="Simulated street map with a phone marker and navigation controls." width="800" height="1629"></span><strong>Explore<span aria-hidden="true">↗</span></strong><small>Search and Find My Car</small></a>
+<a class="shot" href="screens/health.webp"><span class="frame"><img src="screens/health.webp" alt="Battery and range summary with unavailable health readings clearly identified." width="800" height="1629"></span><strong>Health<span aria-hidden="true">↗</span></strong><small>Vehicle reports and diagnostics</small></a></div>
+</section>
+<dialog id="viewer" aria-labelledby="title"><div class="bar"><button type="button" aria-label="Previous screenshot">←</button><b id="title"></b><button type="button" aria-label="Next screenshot">→</button><button type="button" aria-label="Close screenshot">×</button></div><img alt=""></dialog>
+<section id="news" class="feature split">
+<div><div class="tag">Field journal</div><h2>Development news</h2></div>
+<div>
+<!-- Add future articles here, newest first. Copy the article structure and give each a unique id. -->
+<article id="build-41">
+  <div class="kicker"><time datetime="2026-12-19">19 December 2026</time> &nbsp; / &nbsp; Field notes</div>
+  <h3>Build 41 on the road</h3>
+  <p>On a return journey, the phone and the car appeared to be 14 miles apart. They were travelling together. The phone’s marker kept moving, while the Renault service continued to report the position from the previous stop. A second app showed the same time and place. A new vehicle position arrived around switch-off.</p>
+  <details>
+    <summary>Read the full update</summary>
+    <h4>What worked in Build 41</h4>
+    <p>Build 41 is the current private Android build. Testing on a physical phone covered UK postcodes, businesses and international landmarks in Explore. A selected destination opened in Google Maps for driving directions. In a separate test, the driver used Google Maps’ own Send to Car option to continue on the Renault display. R5 Connect does not send routes directly to the car.</p>
+    <h4>Powering a vacuum cleaner from the car</h4>
+    <p>With a vehicle-to-load (V2L) adaptor powering a vacuum cleaner, the app said “Plugged in”. The vehicle report distinguished the adaptor from a charging cable. The test didn’t establish how much power the appliance drew, or how to tell an idle adaptor from one supplying power.</p>
+    <h4>What changes next</h4>
+    <p>Build 42 will give the time of the car’s last position more prominence and label distances to an older fix. We’re also testing how to reuse battery and range readings the app already receives. Charging alerts and background delivery still need real-world verification, especially with the phone locked.</p>
+    <a href="#roadmap">See the development roadmap ↓</a>
+  </details>
+</article>
+</div></section>
+<section id="roadmap" class="feature">
+<div class="kicker">Looking ahead</div><h2>Development roadmap</h2>
+<p>Build 41 is in private use. These milestones describe work in progress and future plans. Features and timings may change.</p>
+<div class="milestones"><div><div><b>Build 42</b><small>In development</small></div><div><h3>Intelligent notifications</h3><p>Charging, climate and weather alerts, quieter updates and clearer report times. Work also covers pull-to-refresh, a one-minute foreground refresh target and personalisation. Reliable alerts with the app closed remain unverified.</p></div></div>
+<div><div><b>Build 43</b><small>Planned</small></div><div><h3>Android widgets</h3><p>See reported battery level, range and charging information on the Android home screen, with the age of each reading.</p></div></div>
+<div><div><b>v0.9</b><small>Planned</small></div><div><h3>Journey planning</h3><p>Save journeys with departure times and charging stops. Explore road-based range for one-way and return trips, including estimated battery level on arrival.</p></div></div>
+<div><div><b>v0.10</b><small>Planned</small></div><div><h3>Driving insights & Android Auto</h3><p>Review energy use across journeys and investigate continuing saved trips on the vehicle display. Android Auto integration is exploratory.</p></div></div>
+<div><div><b>v0.11</b><small>Planned</small></div><div><h3>Standalone & multi-owner support</h3><p>Reduce reliance on a separate computer and support more than one owner with private, separate vehicle data.</p></div></div>
+<div><div><b>v1.0</b><small>Planned</small></div><div><h3>Release candidate</h3><p>Review compatibility, privacy, security and reliability before considering a wider release. No public release date has been set.</p></div></div></div>
+<aside class="note"><strong>Experimental · Vehicle-to-load</strong><p>We’re investigating how to show V2L connection and estimated current draw. An adaptor connection alone cannot confirm that power is flowing.</p></aside>
+</section>
+<section class="feature split" id="beta">
+<div><div class="tag">Private beta</div><h2>Interested in testing?</h2>
+<p>Tell Steve what you’d like to try on Android. He’ll reply by email if a suitable testing place opens up. Expressing interest doesn’t enrol you or guarantee access.</p></div>
+<div class="beta-fields">
+<p class="fine">Please leave out registration numbers, vehicle identifiers, addresses and account details. Your email address will be visible to Steve when you send your message.</p>
+<form id="interest" hidden autocomplete="off">
+<label>First name <small>(optional)</small><input id="first" maxlength="40" placeholder="How should we address you?"></label>
+<label>Android phone <small>(optional)</small><input id="phone" maxlength="60" placeholder="Model and Android version"></label>
+<label>What would you like to test?<textarea id="why" rows="3" maxlength="350" required placeholder="For example, charging alerts or finding my parked car"></textarea></label>
+<p class="fine">The site doesn’t store your answers. Review the draft and press Send in your email app. See the <a href="#privacy">Privacy Policy</a> for how correspondence is handled.</p>
+<div class="actions"><button type="submit">Open email draft ↗</button><button type="button" id="copy">Copy message</button></div>
+<div id="feedback" role="status" class="fine"></div><p class="fine" id="draft" hidden></p>
+</form>
+<p class="fine">Prefer to email directly? Send your interest to <a href="mailto:r5connect.app@gmail.com?subject=R5%20Connect%20beta%20interest">r5connect.app@gmail.com</a> with the subject “R5 Connect beta interest”.</p>
+</div></section><div class="legalhead"><h2>Terms, privacy &amp; contact</h2></div>
+<div class="meta"><b>R5 Connect · UK</b><span>Effective · <time datetime="2026-12-18">18 December 2026</time></span><span>Policy revised · <time datetime="2026-12-19">19 December 2026</time></span></div>
 <main>
 <nav aria-label="Page contents">
 <a href="#terms"><span>01</span>Terms of Use</a>
@@ -87,7 +247,7 @@ footer{color:var(--dim);font-size:13px;border-bottom:0;padding-bottom:48px}
 <h3>UK GDPR lawful bases</h3>
 <p>Where UK data protection law applies to the operator’s processing, the basis depends on the purpose. Information that stays under a user’s control on their own devices is distinct from information the operator receives, such as a support email.</p>
 <dl>
-<div><dt>Legitimate interests · Article 6(1)(f)</dt><dd>The operator’s interests are providing the requested app functions, keeping connections secure, identifying failures and answering support enquiries. This includes the necessary processing of vehicle reports, settings, service diagnostics, search requests and correspondence where the operator controls that processing. These interests apply only where the processing is necessary and your interests, rights and freedoms do not override them. You can object.</dd></div>
+<div><dt>Legitimate interests · Article 6(1)(f)</dt><dd>The operator’s interests are providing the requested app functions, keeping connections secure, identifying failures and answering support and beta enquiries. This includes the necessary processing of vehicle reports, settings, service diagnostics, search requests and correspondence where the operator controls that processing. These interests apply only where the processing is necessary and your interests, rights and freedoms do not override them. You can object.</dd></div>
 <div><dt>Consent · Article 6(1)(a)</dt><dd>Optional phone tracking, continued screen-off tracking, nearby search bias and weather monitoring have separate choices. Where the operator relies on consent, you can withdraw it at any time using the relevant control. Withdrawal does not affect processing that was lawful before you withdrew. Turning off a feature stops its future use but does not recall information already sent.</dd></div>
 <div><dt>Legal obligations · Article 6(1)(c)</dt><dd>Where required by law, the operator uses the necessary information to deal with data protection requests, handle complaints and meet applicable record-keeping duties.</dd></div>
 </dl>
@@ -121,12 +281,12 @@ footer{color:var(--dim);font-size:13px;border-bottom:0;padding-bottom:48px}
 <p>Android notifications may appear on your lock screen according to your device settings. You can manage notification permission in Android settings.</p>
 <h3>Support email</h3>
 <p>Google provides the project’s Gmail mailbox. If you email the operator, Google processes your email address, message, attachments and delivery information. The operator uses them to respond, investigate the issue and keep a record of the resolution.</p>
-<p>Routine support correspondence and attachments are deleted within 12 months of the enquiry closing. If a legal obligation or an unresolved dispute requires a longer record, only the relevant material is kept for as long as necessary. The mailbox provider may retain residual copies under its own backup and deletion policies.</p>
+<p>Routine support and beta correspondence and attachments are deleted within 12 months of the enquiry closing. If a legal obligation or an unresolved dispute requires a longer record, only the relevant material is kept for as long as necessary. The mailbox provider may retain residual copies under its own backup and deletion policies.</p>
 <h3>International transfers</h3>
 <p>Google, GitHub, Tailscale and other providers may process information outside the UK, including in the United States. This can include map searches, network details and support correspondence. The destination depends on the service and its infrastructure. Providers that decide their own purposes and methods are responsible for their own processing and transfers.</p>
 <p>For a restricted transfer the operator is responsible for, a UK adequacy regulation may apply, including the UK Extension to the EU–US Data Privacy Framework for eligible, certified US recipients and covered data. Otherwise an appropriate safeguard is required, such as the UK International Data Transfer Agreement or the UK Addendum to EU standard contractual clauses, with the required assessment and any additional protections, unless a specific legal exception applies.</p>
 <p>See <a href="https://policies.google.com/privacy/frameworks">Google’s transfer frameworks</a> and the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. You can <a href="#contact">ask the operator</a> which safeguards apply to your information and how to obtain a copy.</p>
-<h3>This website</h3><p>This static page contains no analytics, advertising, contact forms or tracking cookies. When hosted on GitHub Pages, GitHub records visitor IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. Following external links opens services with their own privacy practices.</p>
+<h3>This website</h3><p>This page uses no analytics, advertising or tracking cookies. The beta interest form prepares a draft on your device. It does not submit your answers to a website database. Opening the draft passes the text to your email app, which may save it. If you send the email, Steve receives your email address, message and any optional name and phone model you included. These details are used to assess and respond to your enquiry about testing. To withdraw your interest, email r5connect.app@gmail.com.</p><p> When hosted on GitHub Pages, GitHub records visitor IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. Following external links opens services with their own privacy practices.</p>
 </section>
 <section id="contact"><div class="num">07 / Get in touch</div><h2>Support and privacy</h2>
 <p>For help, or to ask about access, corrections, deletion or stopping optional processing, email the project operator. Include the app version and a brief description. Requests about provider-held data may need to go to that provider.</p>
