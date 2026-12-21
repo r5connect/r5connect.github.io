@@ -140,6 +140,20 @@ header{flex-wrap:wrap;gap:16px;padding-block:16px}
 article,.beta-fields{margin-top:30px}
 }
 @media(max-width:380px){.links a{font-size:12px}.actions a,.actions .cta{font-size:13px}.actions .cta{padding-inline:12px;gap:6px}}
+
+.social{display:flex;gap:4px;align-items:center}
+.social a{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-width:44px;min-height:44px;color:var(--y);border:1px solid #393939;border-radius:24px;background:#151515;text-decoration:none;font-weight:650}
+.social svg{width:21px;height:21px}
+.social a:hover,.social a:focus-visible{background:var(--y);border-color:var(--y);color:#090909}
+.social a:focus-visible{outline:2px solid white;outline-offset:3px}
+@media(prefers-reduced-motion:no-preference){.social a{transition:background-color .18s,color .18s,border-color .18s}}
+footer .follow{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.follow strong{color:white;font-size:20px;letter-spacing:-.03em}
+.follow .social{gap:10px;flex-wrap:wrap}
+.follow a{padding:0 14px}
+@media(max-width:1050px){header{flex-wrap:wrap;gap:10px}.links{order:3;justify-content:space-between;width:100%;gap:8px}header .social{margin-left:auto}}
+@media(max-width:480px){header .social{margin:0}header .help{order:4;margin-left:auto}.links{order:5}header{gap:8px}}
+@media(max-width:410px){header .help{order:2}header .social{order:3}header .brand{flex-basis:100%}}
 </style>
 <script src="gallery.js" defer></script>
 </head>
@@ -149,6 +163,7 @@ article,.beta-fields{margin-top:30px}
 <header>
 <a class="brand" href="#top" aria-label="R5 Connect home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="29 31.5 50 45" fill="#fff" role="img" aria-label="R5 Connect five-segment emblem"><path d="M48.714124,32.053107L55.231686,32.053107L44.314105,54.798069L37.796542,54.798069ZM35.274645,60.052022L41.792207,60.052022L34.162669,75.946893L31.635451,75.946893L29.624318,71.823537Z"/><path d="M56.428789,32.053107L62.946352,32.053107L52.028770,54.798069L45.511208,54.798069ZM42.989310,60.052022L49.506872,60.052022L41.877334,75.946893L35.359772,75.946893Z"/><path d="M64.143455,32.053107L70.661017,32.053107L65.617222,42.561013L59.099660,42.561013ZM56.641608,47.681955L63.159170,47.681955L59.743435,54.798069L53.225873,54.798069Z"/><path d="M71.858120,32.053107L78.375682,32.053107L73.331887,42.561013L66.814325,42.561013ZM64.356273,47.681955L70.873835,47.681955L57.306665,75.946893L50.789103,75.946893Z"/><path d="M72.070939,47.681955L74.199122,47.681955L76.449676,52.137839L65.021331,75.946893L58.503768,75.946893Z"/></svg><span>R5</span> CONNECT</a>
 <div class="links"><a href="#gallery">Screens</a><a href="#news">News</a><a href="#roadmap">Roadmap</a><a href="#beta">Beta</a><a href="#privacy">Privacy</a></div>
+<div class="social"><a href="https://www.facebook.com/R5connect.fb" aria-label="Follow R5 Connect on Facebook (opens in a new tab)" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M24 12a12 12 0 1 0-13.88 11.85v-8.38H7.08V12h3.04V9.36c0-3.01 1.8-4.67 4.54-4.67 1.31 0 2.68.23 2.68.23v2.95h-1.51c-1.49 0-1.95.92-1.95 1.87V12h3.33l-.53 3.47h-2.8v8.38A12 12 0 0 0 24 12Z"/></svg></a><a href="https://www.instagram.com/r5connect_app/" aria-label="Follow R5 Connect on Instagram (opens in a new tab)" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2.2"><rect x="1.8" y="1.8" width="20.4" height="20.4" rx="5.8"/><circle cx="12" cy="12" r="4.8"/></g><circle cx="18.1" cy="5.9" r="1.35" fill="currentColor"/></svg></a></div>
 <a class="help" href="#contact">Contact <span aria-hidden="true">↗</span></a>
 </header>
 <div class="hero">
@@ -297,5 +312,7 @@ article,.beta-fields{margin-top:30px}
 </section>
 </div>
 </main>
-<footer><span>R5 Connect · Independent development project</span><a href="#top">Back to top ↑</a></footer>
+<footer>
+<div class="follow"><strong>Follow R5 Connect</strong><div class="social"><a href="https://www.facebook.com/R5connect.fb" aria-label="Follow R5 Connect on Facebook (opens in a new tab)" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M24 12a12 12 0 1 0-13.88 11.85v-8.38H7.08V12h3.04V9.36c0-3.01 1.8-4.67 4.54-4.67 1.31 0 2.68.23 2.68.23v2.95h-1.51c-1.49 0-1.95.92-1.95 1.87V12h3.33l-.53 3.47h-2.8v8.38A12 12 0 0 0 24 12Z"/></svg>Facebook</a><a href="https://www.instagram.com/r5connect_app/" aria-label="Follow R5 Connect on Instagram (opens in a new tab)" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2.2"><rect x="1.8" y="1.8" width="20.4" height="20.4" rx="5.8"/><circle cx="12" cy="12" r="4.8"/></g><circle cx="18.1" cy="5.9" r="1.35" fill="currentColor"/></svg>Instagram</a></div></div>
+<span>R5 Connect · Independent development project</span><a href="#top">Back to top ↑</a></footer>
 </div></body></html>
