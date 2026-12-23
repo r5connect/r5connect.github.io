@@ -6,9 +6,20 @@
 <meta name="theme-color" content="#000000">
 <meta name="referrer" content="no-referrer">
 <link rel="canonical" href="https://r5connect.github.io/">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; script-src 'self'; media-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <title>R5 Connect · Independent Android companion for the Renault 5</title>
-<meta name="description" content="Explore R5 Connect, a private Android project for the Renault 5 E-Tech. See app screenshots, road test notes, the roadmap, terms and privacy policy.">
+<link rel="canonical" href="https://r5connect.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://r5connect.github.io/">
+<meta property="og:title" content="R5 Connect · Your Renault 5. Reimagined.">
+<meta property="og:description" content="Explore an independent Android companion for Renault 5 E-Tech owners. Watch the film and follow private development.">
+<meta property="og:image" content="https://r5connect.github.io/social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The segmented R5 Connect emblem and a yellow Renault 5 E-Tech">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="R5 Connect is an independent Android companion for Renault 5 E-Tech owners. Watch the teaser, explore the screens and follow private testing of Build 42E.2.">
 <style>
 :root{color-scheme:dark;--y:#ffd326;--line:#292a2c;--dim:#acafb5}
 *{box-sizing:border-box}
@@ -154,6 +165,24 @@ footer .follow{width:100%;display:flex;align-items:center;justify-content:space-
 @media(max-width:1050px){header{flex-wrap:wrap;gap:10px}.links{order:3;justify-content:space-between;width:100%;gap:8px}header .social{margin-left:auto}}
 @media(max-width:480px){header .social{margin:0}header .help{order:4;margin-left:auto}.links{order:5}header{gap:8px}}
 @media(max-width:410px){header .help{order:2}header .social{order:3}header .brand{flex-basis:100%}}
+#film video{background:#07080a;display:block;width:100%;aspect-ratio:16/9;border:1px solid #373738;border-radius:20px}
+.filmhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.filmhead h2{margin:0}.filmhead span{font-size:14px;color:#c1c1c1}
+#film details{margin:15px 0 0}#film summary{min-height:44px;padding-block:10px}
+#gallery .frame{aspect-ratio:9/19;background:#090a0c;border:4px solid #242527;box-shadow:0 0 0 1px #464649,0 12px 25px #0004}
+#gallery .shot:hover .frame,#gallery .shot:focus-visible .frame{box-shadow:0 0 0 2px var(--y)}
+#gallery .frame img{width:100%;height:100%;object-fit:contain}
+#gallery .shot strong{font-size:clamp(15px,1.5vw,19px);gap:3px;line-height:1.25}
+#gallery .shot small{display:block;margin-top:6px}
+#gallery .eyeline{font-size:11px;letter-spacing:.07em;color:var(--y);text-transform:uppercase;margin-top:14px;display:block;font-weight:700}
+#gallery .shot strong{margin-top:5px}
+#gallery .shots{row-gap:31px}
+#viewer{overflow:auto}#viewer img{max-height:calc(95dvh - 153px);object-fit:contain}
+#viewer .caption{font-size:14px;line-height:1.4;color:#dedede;max-width:390px;margin:10px auto;padding:0 10px}
+#viewer .bar{position:sticky;top:0;background:#08090b;z-index:1}
+#viewer .bar b{font-size:14px;line-height:1.2}#viewer .bar button{flex-shrink:0}
+@media(max-width:500px){#gallery .eyeline{font-size:10px}#gallery .shot small{font-size:13px}#film video{border-radius:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*{transition:none!important}}
 </style>
 <script src="gallery.js" defer></script>
 </head>
@@ -170,27 +199,55 @@ footer .follow{width:100%;display:flex;align-items:center;justify-content:space-
 <div class="lead">
 <div class="tag">Private development</div>
 <h1>R5 <span>Connect</span></h1>
-<p>An independent Android companion for the Renault 5 E-Tech. Check your range, review charging sessions and warm the cabin before you leave.</p>
-<div class="actions"><a class="cta" href="#gallery">Explore the app <span>↓</span></a><a href="#news">Development news</a></div>
+<p>An independent Android companion for Renault 5 E-Tech owners. Check your range, review charging sessions and warm the cabin before you leave.</p>
+<div class="actions"><a class="cta" href="#film">Watch the film <span>↓</span></a><a href="#gallery">Explore the app</a></div>
 </div>
 <div class="vehicle"><div aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="29 31.5 50 45" fill="#fff" role="img" aria-label="R5 Connect five-segment emblem"><path d="M48.714124,32.053107L55.231686,32.053107L44.314105,54.798069L37.796542,54.798069ZM35.274645,60.052022L41.792207,60.052022L34.162669,75.946893L31.635451,75.946893L29.624318,71.823537Z"/><path d="M56.428789,32.053107L62.946352,32.053107L52.028770,54.798069L45.511208,54.798069ZM42.989310,60.052022L49.506872,60.052022L41.877334,75.946893L35.359772,75.946893Z"/><path d="M64.143455,32.053107L70.661017,32.053107L65.617222,42.561013L59.099660,42.561013ZM56.641608,47.681955L63.159170,47.681955L59.743435,54.798069L53.225873,54.798069Z"/><path d="M71.858120,32.053107L78.375682,32.053107L73.331887,42.561013L66.814325,42.561013ZM64.356273,47.681955L70.873835,47.681955L57.306665,75.946893L50.789103,75.946893Z"/><path d="M72.070939,47.681955L74.199122,47.681955L76.449676,52.137839L65.021331,75.946893L58.503768,75.946893Z"/></svg></div><img width="1320" height="660" src="renault-5.webp" alt="Yellow Renault 5 E-Tech seen from the front and side" fetchpriority="high"></div>
 </div>
-<div class="status"><b>Build 41 · Private testing</b><span>No public download. R5 Connect is unofficial and independent of Renault.</span><a href="#beta">Register beta interest ↗</a></div>
+<div class="status"><b>Build 42E.2 · Private testing</b><span>No public download. Renault does not endorse or sponsor this independent project.</span><a href="#beta">Register beta interest ↗</a></div>
+<section id="film" class="feature" aria-labelledby="film-heading">
+<div class="filmhead"><h2 id="film-heading">Your Renault 5. Reimagined.</h2><span>00:28 · Silent film</span></div>
+<video controls playsinline preload="none" poster="poster.jpg" width="1280" height="720" style="height:auto" aria-label="R5 Connect development teaser" aria-describedby="description-film"><source src="teaser.mp4" type="video/mp4"><a href="teaser.mp4">Open the MP4</a></video>
+<details id="description-film"><summary>Film description and development status</summary><p>A yellow Renault 5 emerges from darkness, followed by the segmented R5 Connect emblem. A phone shows battery and range, animated progress towards a charge limit, immediate climate controls and a proposed departure editor with cabin heating. The Health screen shows partial diagnostics. A blue car illustrates personalisation, then Activity lists example alerts. A map concept closes the film before the logo and website address appear.</p><p>The Android previews use simulated data. The map is a separate browser experiment. The film has no audio.</p></details>
+</section>
 <section class="feature" id="gallery">
 <div class="kicker">App gallery</div>
-<h2>Five screens, one car.</h2>
-<p>Captured on an Android phone using the approved offline Build 31 with simulated data. Later builds have changed some controls. Select a screen to enlarge it.</p>
-<div class="shots"><a class="shot" href="screens/home.webp"><span class="frame"><img src="screens/home.webp" alt="A yellow Renault 5 above the battery gauge and climate, horn and lights controls." width="800" height="1142"></span><strong>Home<span aria-hidden="true">↗</span></strong><small>Battery, range and quick controls</small></a>
-<a class="shot" href="screens/charge.webp"><span class="frame"><img src="screens/charge.webp" alt="Charge limits with two sliders on a single rail and an example charging session." width="800" height="1629"></span><strong>Charge<span aria-hidden="true">↗</span></strong><small>Charge limits and session history</small></a>
-<a class="shot" href="screens/controls.webp"><span class="frame"><img src="screens/controls.webp" alt="Right-hand-drive cockpit with temperature controls and scheduled departures." width="800" height="1629"></span><strong>Controls<span aria-hidden="true">↗</span></strong><small>Cabin temperature and departures</small></a>
-<a class="shot" href="screens/explore.webp"><span class="frame"><img src="screens/explore.webp" alt="Simulated street map with a phone marker and navigation controls." width="800" height="1629"></span><strong>Explore<span aria-hidden="true">↗</span></strong><small>Search and Find My Car</small></a>
-<a class="shot" href="screens/health.webp"><span class="frame"><img src="screens/health.webp" alt="Battery and range summary with unavailable health readings clearly identified." width="800" height="1629"></span><strong>Health<span aria-hidden="true">↗</span></strong><small>Vehicle reports and diagnostics</small></a></div>
+<h2>Inside R5 Connect</h2>
+<p>Explore the private Android builds with simulated vehicle data. Select a screen to enlarge it. The programme editor and future mapping study show work still under investigation.</p>
+<div class="shots"><a class="shot" href="screens/dashboard.webp"><span class="frame"><img loading="lazy" decoding="async" src="screens/dashboard.webp" alt="A yellow Renault 5 above the simulated battery and range dashboard."></span><span class="eyeline">Simulated</span><strong>Home<span aria-hidden="true">↗</span></strong><small>Battery, estimated range and cabin temperature in one view.</small></a>
+<a class="shot" href="screens/limits.webp"><span class="frame"><img loading="lazy" decoding="async" src="screens/limits.webp" alt="Side profile of the car with charge limit sliders and charging history."></span><span class="eyeline">Simulated</span><strong>Charge limits<span aria-hidden="true">↗</span></strong><small>See the lower and upper limits against the battery level.</small></a>
+<a class="shot" href="screens/charging.webp"><span class="frame"><img loading="lazy" decoding="async" src="screens/charging.webp" alt="Simulated 88% charge in the Home and Charge design previews."></span><span class="eyeline">Simulated</span><strong>Charging<span aria-hidden="true">↗</span></strong><small>A frame from the charging animation. Power is illustrative.</small></a>
+<a class="shot" href="screens/climate.webp"><span class="frame"><img loading="lazy" decoding="async" src="screens/climate.webp" alt="Climate panel with the cockpit, temperature and start control."></span><span class="eyeline">Simulated</span><strong>Climate<span aria-hidden="true">↗</span></strong><small>Immediate preconditioning and the cabin display.</small></a>
+<a class="shot" href="screens/heating.webp"><span class="frame"><img loading="lazy" decoding="async" src="screens/heating.webp" alt="Offline editor showing selected heated seat and steering wheel areas."></span><span class="eyeline">Editor concept</span><strong>Cabin heating<span aria-hidden="true">↗</span></strong><small>Seat and steering wheel selections in the programme editor.</small></a>
+<a class="shot" href="screens/programmes.webp"><span class="frame"><img loading="lazy" decoding="async" src="screens/programmes.webp" alt="Three example departures and shared preconditioning options."></span><span class="eyeline">Editor concept</span><strong>Departures<span aria-hidden="true">↗</span></strong><small>Weekdays, departure times and shared settings. Vehicle writes remain under review.</small></a>
+<a class="shot" href="screens/explore.webp"><span class="frame"><img loading="lazy" decoding="async" src="screens/explore.webp" alt="Earlier Android test map with a simulated phone marker and no available vehicle fix."></span><span class="eyeline">Simulated</span><strong>Explore<span aria-hidden="true">↗</span></strong><small>The phone stays visible when the car has no reported position.</small></a>
+<a class="shot" href="screens/diagnostics.webp"><span class="frame"><img loading="lazy" decoding="async" src="screens/diagnostics.webp" alt="Partial data view with a battery health gauge and separate BMS and vehicle charge levels."></span><span class="eyeline">Simulated</span><strong>Vehicle health<span aria-hidden="true">↗</span></strong><small>Optional OBDLink LX readings. Missing pack data stays blank.</small></a>
+<a class="shot" href="screens/appearance.webp"><span class="frame"><img loading="lazy" decoding="async" src="screens/appearance.webp" alt="Blue car artwork with mint controls and a fictional vehicle profile."></span><span class="eyeline">Simulated</span><strong>My Vehicle<span aria-hidden="true">↗</span></strong><small>Choose the body colour and app accent independently.</small></a>
+<a class="shot" href="screens/activity.webp"><span class="frame"><img loading="lazy" decoding="async" src="screens/activity.webp" alt="Example charging, cable and frost decisions in the Activity list."></span><span class="eyeline">Simulated</span><strong>Activity<span aria-hidden="true">↗</span></strong><small>See which alerts were sent to Android or held during quiet hours.</small></a>
+<a class="shot" href="screens/target.webp"><span class="frame"><img loading="lazy" decoding="async" src="screens/target.webp" alt="Home and Charge previews showing a simulated charge target."></span><span class="eyeline">Simulated</span><strong>Charge target<span aria-hidden="true">↗</span></strong><small>A frame from the completion effect. Live acceptance remains open.</small></a>
+<a class="shot" href="screens/concept.png"><span class="frame"><img loading="lazy" decoding="async" src="screens/concept.png" alt="Future Explore concept with demonstration markers on an OpenFreeMap map."></span><span class="eyeline">Browser concept</span><strong>Offline search<span aria-hidden="true">↗</span></strong><small>MapLibre browser study with a local London search index. The map uses online tiles.</small></a></div>
 </section>
-<dialog id="viewer" aria-labelledby="title"><div class="bar"><button type="button" aria-label="Previous screenshot">←</button><b id="title"></b><button type="button" aria-label="Next screenshot">→</button><button type="button" aria-label="Close screenshot">×</button></div><img alt=""></dialog>
+<dialog id="viewer" aria-labelledby="title"><div class="bar"><button type="button" aria-label="Previous screenshot">←</button><b id="title" aria-live="polite"></b><button type="button" aria-label="Next screenshot">→</button><button type="button" aria-label="Close screenshot">×</button></div><img alt=""><p class="caption"></p></dialog>
 <section id="news" class="feature split">
 <div><div class="tag">Field journal</div><h2>Development news</h2></div>
 <div>
 <!-- Add future articles here, newest first. Copy the article structure and give each a unique id. -->
+<article id="build-42e2">
+<div class="kicker"><time datetime="2026-12-23">23 December 2026</time> &nbsp; / &nbsp; Private Android testing</div>
+<h3>Build 42E.2 · What the car reports</h3>
+<p>During a recent charge, the last reading showed 72% and charging. The next arrived seven minutes and 42 seconds later, at 80% with the cable already out. We could tell charging had ended, but we couldn’t tell when. That gap is why timely alerts remain a priority.</p>
+<details><summary>Read the development update</summary>
+<h4>On the road and in the cabin</h4>
+<p>Earlier phone tests confirmed a complete preconditioning cycle and delivery of an overnight frost warning. Drivers can choose a vehicle colour separately from the app accent. The latest private build also refines startup on mobile data while retaining the existing secure connection.</p>
+<h4>Optional Bluetooth diagnostics</h4>
+<p>Testing with an OBDLink LX has shown battery health and the battery management system’s charge level. That figure can differ from the percentage on the dashboard. An adapter is optional for everyday use.</p>
+<p>Build 42E.2 adds a quicker way to reconnect after switching apps and more detail in the diagnostic export. We’re checking how the app interprets pack voltage and current. Until both readings are valid and fresh, calculated battery power stays blank.</p>
+<h4>What still needs testing</h4>
+<p>We’re checking charging and climate alerts against real events. Sending an alert to Android doesn’t prove the driver saw it. Reliable detection while the app is closed, automatic Bluetooth connection and changes to scheduled cabin settings still need verification.</p>
+<h4>Looking further ahead</h4>
+<p>We’ve asked Renault about supported My Renault account linking. No official API access has been granted. Our goal is secure mobile use without a permanent laptop or VPN, keeping ordinary use subscription-free wherever sustainable.</p>
+<p>A separate MapLibre study pairs open map data with offline destination search. Android home screen widgets are planned for Build 43. Intelligent EV journey planning and a future native iOS app are longer-term research topics.</p>
+</details></article>
 <article id="build-41">
   <div class="kicker"><time datetime="2026-12-19">19 December 2026</time> &nbsp; / &nbsp; Field notes</div>
   <h3>Build 41 on the road</h3>
@@ -209,8 +266,8 @@ footer .follow{width:100%;display:flex;align-items:center;justify-content:space-
 </div></section>
 <section id="roadmap" class="feature">
 <div class="kicker">Looking ahead</div><h2>Development roadmap</h2>
-<p>Build 41 is in private use. These milestones describe work in progress and future plans. Features and timings may change.</p>
-<div class="milestones"><div><div><b>Build 42</b><small>In development</small></div><div><h3>Intelligent notifications</h3><p>Charging, climate and weather alerts, quieter updates and clearer report times. Work also covers pull-to-refresh, a one-minute foreground refresh target and personalisation. Reliable alerts with the app closed remain unverified.</p></div></div>
+<p>Build 42E.2 is in private testing. These milestones describe work in progress and future plans. Features and timings may change.</p>
+<div class="milestones"><div><div><b>Build 42E.2</b><small>Private testing</small></div><div><h3>Intelligent notifications</h3><p>Charging, climate and weather alerts, quieter updates and clearer report times. Personalisation is available in private builds. Coordinated refresh remains under investigation. Reliable alerts with the app closed remain unverified.</p></div></div>
 <div><div><b>Build 43</b><small>Planned</small></div><div><h3>Android widgets</h3><p>See reported battery level, range and charging information on the Android home screen, with the age of each reading.</p></div></div>
 <div><div><b>v0.9</b><small>Planned</small></div><div><h3>Journey planning</h3><p>Save journeys with departure times and charging stops. Explore road-based range for one-way and return trips, including estimated battery level on arrival.</p></div></div>
 <div><div><b>v0.10</b><small>Planned</small></div><div><h3>Driving insights & Android Auto</h3><p>Review energy use across journeys and investigate continuing saved trips on the vehicle display. Android Auto integration is exploratory.</p></div></div>

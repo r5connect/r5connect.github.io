@@ -6,7 +6,8 @@ function show(index){
   const chosen=shots[current].querySelector('img'),image=viewer.querySelector('img');
   image.src=chosen.src;
   image.alt=chosen.alt;
-  viewer.querySelector('b').textContent=shots[current].querySelector('strong').firstChild.data+' · '+(current+1)+'/5';
+  viewer.querySelector('b').textContent=shots[current].querySelector('strong').firstChild.data+' · '+(current+1)+'/'+shots.length;
+  viewer.querySelector('.caption').textContent=shots[current].querySelector('.eyeline').textContent+' · '+shots[current].querySelector('small').textContent;
 }
 if(viewer.showModal){
   shots.forEach((shot,i)=>shot.addEventListener('click',e=>{
